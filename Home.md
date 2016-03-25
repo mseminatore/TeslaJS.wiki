@@ -12,7 +12,7 @@ Just added support for enable/disable valet mode.
 
 I hope to track and add new API features as they are introduced.  Feel free to let us know if we are missing something.  On our radar:
 
-* Proper logout support
+* Proper logout support - if possible
 * Calendar support
 * Summon
 
@@ -24,3 +24,4 @@ I hope to track and add new API features as they are introduced.  Feel free to l
 * front_defrost_on/off
 * rear_defrost_on/off
 * charge_port_door_close
+* reset_valet_pin
