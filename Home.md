@@ -23,3 +23,4 @@ I hope to track and add new API features as they are introduced.  Feel free to l
 * vehicle_subscriptions
 * front_defrost_on/off
 * rear_defrost_on/off
+* charge_port_door_close
