@@ -2,9 +2,15 @@
 
 ## Known Issues
 
+* waiting on confirmation of successful Model X usage
+
 ## Newest Features
 
-Just added support for enable/disable valet mode.
+Recently added the following features:
+
+* support and sample for enable/disable valet mode
+* sample for setting the charge limit
+* sample for remote start
 
 ## Roadmap
 
