@@ -2,7 +2,9 @@
 
 ## Known Issues
 
-* waiting on confirmation of successful Model X usage
+* Streaming support not yet fully tested
+* The **testla** app doesn't simulate streaming
+* The **logout** sample doesn't invalidate Auth tokens - known Tesla REST limitation
 
 ## Newest Features
 
@@ -18,7 +20,6 @@ I hope to track and add new API features as they are introduced.  Feel free to l
 
 ### API and Feature TODO
 
-* Proper logout support - if possible
 * Calendar support
 * Summon
 * upcoming_calendar_entries
