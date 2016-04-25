@@ -10,9 +10,7 @@
 
 Recently added the following features:
 
-* support and sample for enable/disable valet mode
-* sample for setting the charge limit
-* sample for remote start
+* The TesTla app now simulates all API's and provides updateable web views of server state
 
 ## Roadmap
 
