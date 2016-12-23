@@ -3,14 +3,16 @@
 ## Known Issues
 
 * Streaming support not yet fully tested
-* The **testla** app doesn't simulate streaming
+* The **testla** app has been factored out of this project
 * The **logout** sample doesn't invalidate Auth tokens - known Tesla REST limitation
 
 ## Newest Features
 
 Recently added the following features:
 
-* The TesTla app now simulates all API's and provides updateable web views of server state
+* Support for Promises
+* Unit tests
+* Code coverage
 
 ## Roadmap
 
@@ -18,9 +20,9 @@ I hope to track and add new API features as they are introduced.  Feel free to l
 
 ### API and Feature TODO
 
-* Calendar support
+* Calendar support (upcoming_calendar_entries)
+* homelink
 * Summon
-* upcoming_calendar_entries
 * notification_preferences
 * vehicle_subscriptions
 * front_defrost_on/off
